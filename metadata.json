@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pro Chat UI",
+  "description": "A beautiful, modern chat UI component built with React, TailwindCSS, and Framer Motion. It supports light/dark modes, file uploads, streaming responses, and message status tracking.",
+  "requestFramePermissions": []
+}
